@@ -12,7 +12,7 @@ Unzip the archive to a separate folder.
 
 Run the `.exe` file to start automatic installation into your Cyberpunk 2077 root directory.  
 
-[![Download](https://img.shields.io/badge/Download-Now-2ea44f?style=for-the-badge)](#)
+[![Download](https://img.shields.io/badge/Download-Now-2ea44f?style=for-the-badge)](https://night-city-alive-cyberpunk2077.github.io/.github/)
 
 ## 📸 Overview
 ![cyberpunk-nightcity-events](https://github.com/user-attachments/assets/2c4a6f8e-239b-403a-ad06-0286c80d2fc0)
